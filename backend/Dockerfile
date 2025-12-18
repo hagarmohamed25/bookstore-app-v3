@@ -1,3 +1,4 @@
+
 # Use an official Node.js runtime as a parent image
 FROM node:18-alpine
 
@@ -13,8 +14,8 @@ RUN npm install
 # Bundle app source
 COPY . .
 
-# Your app binds to port 5000, so you'll use this port
-EXPOSE 5000
+# Your app binds to port 3001 (matching Kubernetes manifest)
+EXPOSE 3001
 
 # Define the command to run your app
 CMD [ "npm", "start" ]
